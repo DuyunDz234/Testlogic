@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">TestLogic</string>
+    <string name="title">Kiểm chứng thuật toán cục bộ</string>
+    <string name="history_hint">Nhập lịch sử, ví dụ: L,H,L,H</string>
+    <string name="add_low">Thêm L</string>
+    <string name="add_high">Thêm H</string>
+    <string name="clear">Xóa</string>
+    <string name="predict">Dự đoán</string>
+    <string name="result_default">Kết quả: --</string>
+    <string name="error_min_sessions">Cần ít nhất %1$d phiên.</string>
+    <string name="prediction_result">Kết quả: %1$s / %2$s</string>
+    <string name="disclaimer">Chỉ dùng để kiểm chứng logic. Không phải AI và không đảm bảo thắng cược.</string>
+</resources>
