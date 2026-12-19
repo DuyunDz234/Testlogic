@@ -9,6 +9,7 @@ import android.widget.TextView
 class MainActivity : Activity() {
     private lateinit var historyInput: EditText
     private lateinit var resultText: TextView
+    private lateinit var selfTestResult: TextView
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -16,6 +17,7 @@ class MainActivity : Activity() {
 
         historyInput = findViewById(R.id.historyInput)
         resultText = findViewById(R.id.resultText)
+        selfTestResult = findViewById(R.id.selfTestResult)
 
         findViewById<Button>(R.id.addLowButton).setOnClickListener { appendToken("L") }
         findViewById<Button>(R.id.addHighButton).setOnClickListener { appendToken("H") }
@@ -24,6 +26,7 @@ class MainActivity : Activity() {
             resultText.setText(R.string.result_default)
         }
         findViewById<Button>(R.id.predictButton).setOnClickListener { predict() }
+        findViewById<Button>(R.id.selfTestButton).setOnClickListener { runSelfTest() }
     }
 
     private fun appendToken(token: String) {
@@ -43,5 +46,12 @@ class MainActivity : Activity() {
         } else {
             getString(R.string.prediction_result, prediction.firstText, prediction.secondText)
         }
+    }
+
+    private fun runSelfTest() {
+        val summary = SelfTest.run()
+        selfTestResult.text = summary.summaryText()
+        val color = if (summary.ok) R.color.success else R.color.high
+        selfTestResult.setTextColor(resources.getColor(color, theme))
     }
 }
