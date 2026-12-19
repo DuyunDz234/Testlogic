@@ -1,18 +1,24 @@
 <resources>
     <string name="app_name">TestLogic</string>
     <string name="title">TestLogic</string>
-    <string name="subtitle">Local algorithm verification</string>
+    <string name="subtitle">Material 3 • Local logic check</string>
     <string name="history_label">Lịch sử phiên</string>
     <string name="history_hint">Nhập lịch sử, ví dụ: L,H,L,H</string>
+    <string name="history_support">Tối thiểu 10 phiên; phân biệt hoa/thường.</string>
     <string name="add_low">Thêm L</string>
     <string name="add_high">Thêm H</string>
     <string name="clear">Xóa</string>
     <string name="predict">Tính kết quả</string>
-    <string name="result_default">Kết quả: --</string>
-    <string name="error_min_sessions">Cần ít nhất %1$d phiên.</string>
+    <string name="result_default">Kết quả: —</string>
+    <plurals name="error_min_sessions">
+        <item quantity="one">Cần ít nhất %d phiên.</item>
+        <item quantity="other">Cần ít nhất %d phiên.</item>
+    </plurals>
     <string name="prediction_result">Kết quả: %1$s / %2$s</string>
     <string name="self_test_title">Kiểm thử tự động</string>
+    <string name="self_test_description">Chạy 80 trường hợp trên nền, không chặn giao diện.</string>
     <string name="self_test_button">Chạy 80 test</string>
     <string name="self_test_default">Nhấn nút để chạy 80 trường hợp.</string>
+    <string name="self_test_running">Đang chạy 80 trường hợp…</string>
     <string name="disclaimer">Chỉ dùng để kiểm chứng logic. Không phải AI và không đảm bảo thắng cược.</string>
 </resources>
